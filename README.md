@@ -86,6 +86,7 @@ A curated list of awesome WebRTC modules and resources. Inspired by [awesome-pyt
 
 * [adapter.js](https://github.com/webrtc/adapter): shim maintained by Google to cope with API changes and platform differences.
 * [getUserMedia.js](https://github.com/addyosmani/getUserMedia.js): polyfill from Addy Osmani
+* [meeting-speed-benchmark](https://github.com/FlicLabs/meeting-speed-benchmark): open-source Playwright + Chromium CDP + WebRTC getStats() benchmark for measuring browser video meeting join speed, latency, and low-bandwidth stability (150-350 kbps).
 * Chrome-Firefox: <http://www.webrtc.org/web-apis/interop>
 * Stats and information for current RTCPeerConnection session: <chrome://webrtc-internals>
 * File bugs at <http://crbug.com/new>
